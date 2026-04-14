@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Large datasets (ignore everything by default)
+data/*.csv
+
+# But KEEP this one dataset
+!data/youtube_with_thumbnails.csv
+
+# Outputs (ignore everything)
+outputs/*
+
+# But KEEP this one output
+!outputs/face_crop_embeddings.csv
+
+# OS files (Mac)
+.DS_Store

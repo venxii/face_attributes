@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+torch
+transformers
+torchvision
+mediapipe
+opencv-python
+Pillow
+tqdm
+requests
