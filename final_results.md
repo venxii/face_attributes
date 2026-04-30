@@ -1,4 +1,4 @@
-# Final Model Results (For Professor)
+# Final Model Results
 
 ## Final Output
 
